@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Szkoła 28 Gliwice</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: #f0f4ff;
+
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        header {
+            background: #1e3a8a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            background: #2563eb;
+            flex-wrap: wrap;
+        }
+
+        nav button {
+            background: none;
+            border: none;
+            color: white;
+            padding: 15px 20px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        nav button:hover {
+            background: #1e40af;
+        }
+
+        .content {
+            padding: 20px;
+            flex: 1;
+        }
+
+        .tab {
+            display: none;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 15px;
+        }
+
+        .active {
+            display: block;
+        }
+
+        footer {
+            background: #1e3a8a;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        /* ===== TABLE ===== */
+        .timetable {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        .timetable th, .timetable td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: center;
+        }
+
+        .timetable th {
+            background: #1e3a8a;
+            color: white;
+        }
+
+        .timetable tr:nth-child(even) {
+            background: #f3f6ff;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Szkoła 28 w Gliwicach</h1>
+    <p>Nieoficjalna strona szkolna</p>
+</header>
+
+<nav>
+    <button onclick="openTab('tab1')">Podstawowe informacje</button>
+    <button onclick="openTab('tab2')">Nauczyciele</button>
+    <button onclick="openTab('tab3')">Dzwonki</button>
+</nav>
+
+<div class="content">
+
+    <!-- TAB 1 -->
+    <div id="tab1" class="tab active">
+        <h2>Podstawowe informacje</h2>
+        <p><strong>Adres:</strong> ul. Marcina Strzody 4, 44-100 Gliwice.</p>
+        <p><strong>Dyrektor:</strong> Mgr. Magdaleny Paciorek.</p>
+        <p><strong>Telefon:</strong> (32) 231-43-69.</p>
+        <p><strong>E-mail:</strong> sekretariat@zsp14.gliwice.eu.</p>
+    </div>
+
+    <!-- TAB 2 -->
+    <div id="tab2" class="tab">
+        <h2>Nauczyciele</h2>
+
+        <p><strong>Basen</strong> – Marzena Budzyńska-Mordal</p>
+        <p><strong>Basen</strong> – Tomasz Machnik</p>
+
+        <p><strong>Edukacja zdrowotna</strong> – Grażyna Zarychta</p>
+        <p><strong>Historia</strong> – Iwona Urbanek</p>
+
+        <p><strong>Informatyka</strong> – Przemysław Kulik</p>
+        <p><strong>Informatyka</strong> – Przemysław Pomorski</p>
+
+        <p><strong>Język angielski</strong> – Katarzyna Sowińska (wychowawca)</p>
+        <p><strong>Język polski</strong> – Daniel Gizicki</p>
+
+        <p><strong>Matematyka</strong> – Mariola Dumin-Kowal</p>
+        <p><strong>Muzyka</strong> – Adam Solski</p>
+        <p><strong>Plastyka</strong> – Anna Wysocka</p>
+        <p><strong>Przyroda</strong> – Justyna Karczewska</p>
+        <p><strong>Religia</strong> – Bożena Kulik</p>
+        <p><strong>Technika</strong> – Anna Wysocka</p>
+
+        <p><strong>Wychowanie fizyczne</strong> – Marzena Budzyńska-Mordal</p>
+        <p><strong>Wychowanie fizyczne</strong> – Małgorzata Chełska-Urbańska</p>
+        <p><strong>Wychowanie fizyczne</strong> – Jarosław Kozioł</p>
+        <p><strong>Wychowanie fizyczne</strong> – Tomasz Machnik</p>
+        <p><strong>Wychowanie fizyczne</strong> – Sylwester Walczuk</p>
+        <p><strong>Wychowanie fizyczne</strong> – Aleksandra Witkowska</p>
+    </div>
+
+    <!-- TAB 3 -->
+    <div id="tab3" class="tab">
+        <h2>Dzwonki</h2>
+
+        <table class="timetable">
+            <tr>
+                <th>Numer lekcji</th>
+                <th>Godzina</th>
+                <th>Przerwa</th>
+            </tr>
+
+            <tr>
+                <td>1</td>
+                <td>8:00 – 8:45</td>
+                <td>10 min</td>
+            </tr>
+
+            <tr>
+                <td>2</td>
+                <td>8:55 – 9:40</td>
+                <td>10 min</td>
+            </tr>
+
+            <tr>
+                <td>3</td>
+                <td>9:50 – 10:35</td>
+                <td>10 min</td>
+            </tr>
+
+            <tr>
+                <td>4</td>
+                <td>10:45 – 11:30</td>
+                <td>10 min</td>
+            </tr>
+
+            <tr>
+                <td>5</td>
+                <td>11:45 – 12:30</td>
+                <td>15 min</td>
+            </tr>
+
+            <tr>
+                <td>6</td>
+                <td>12:45 – 13:30</td>
+                <td>15 min</td>
+            </tr>
+
+            <tr>
+                <td>7</td>
+                <td>13:45 – 14:30</td>
+                <td>-</td>
+            </tr>
+        </table>
+    </div>
+
+</div>
+
+<script>
+    function openTab(tabId) {
+        let tabs = document.querySelectorAll(".tab");
+        tabs.forEach(tab => tab.classList.remove("active"));
+        document.getElementById(tabId).classList.add("active");
+    }
+</script>
+
+<footer>
+    <p>© 2026 Szkoła 28 w Gliwicach</p>
+    <p>Wszystkie prawa zastrzeżone</p>
+</footer>
+
+</body>
+</html>
